@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoRide – La Terraza E-Bike</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════
+     SPLASH SCREEN
+════════════════════════════════ -->
+  <div class="screen active" id="splash">
+    <div class="splash-bg"></div>
+    <div class="splash-logo">Eco<em>Ride</em></div>
+    <div class="splash-tag">La Terraza · E-Bike Rides</div>
+    <div class="splash-sub">Imus, Cavite</div>
+    <div class="splash-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     LANDING SCREEN
+════════════════════════════════ -->
+  <div class="screen" id="landing">
+    <div class="landing-bg"></div>
+    <div class="landing-inner">
+
+      <div class="land-badge">📍 La Terraza Subdivision</div>
+      <div class="land-logo">Eco<em>Ride</em></div>
+      <div class="land-tagline">Your e-bike ride service inside La Terraza, Imus</div>
+
+      <div class="bike-visual">
+        <div class="glow"></div>
+        <image style="position:relative;z-index:1">⚡🚲</image>
+      </div>
+
+      <div class="features">
+        <div class="feat">
+          <div class="feat-icon">🗺️</div>
+          <div class="feat-text"><strong>La Terraza Routes Only</strong>Within-subdivision rides</div>
+        </div>
+        <div class="feat">
+          <div class="feat-icon">⚡</div>
+          <div class="feat-text"><strong>Zero Emissions</strong>100% electric e-bikes</div>
+        </div>
+        <div class="feat">
+          <div class="feat-icon">💸</div>
+          <div class="feat-text"><strong>Affordable Fares</strong>Starting at ₱10 per ride</div>
+        </div>
+      </div>
+
+      <div class="land-actions">
+        <button class="btn-primary" id="useEcoRideBtn">Use EcoRide →</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     ROLE SELECT SCREEN
+════════════════════════════════ -->
+  <div class="screen" id="role-select">
+    <div class="role-bg"></div>
+    <div class="role-inner">
+
+      <div class="role-title">Who are you?</div>
+      <div class="role-sub">Select your role to continue</div>
+
+      <div class="role-cards">
+        <div class="role-card" data-role="passenger">
+          <div class="role-icon passenger">🙋</div>
+          <div class="role-info">
+            <h3>Passenger</h3>
+            <p>Book a ride within La Terraza</p>
+          </div>
+          <div class="role-arrow">›</div>
+        </div>
+
+        <div class="role-card" data-role="rider">
+          <div class="role-icon rider">⚡</div>
+          <div class="role-info">
+            <h3>E-Bike Rider</h3>
+            <p>Accept trips and earn</p>
+          </div>
+          <div class="role-arrow">›</div>
+        </div>
+
+        <div class="role-card" data-role="admin">
+          <div class="role-icon admin">🛡️</div>
+          <div class="role-info">
+            <h3>Admin</h3>
+            <p>Manage the platform</p>
+          </div>
+          <div class="role-arrow">›</div>
+        </div>
+      </div>
+
+      <div class="role-back">
+        <button id="backToLandingBtn">← Back to Home</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     LOGIN SCREEN
+════════════════════════════════ -->
+  <div class="screen" id="login">
+    <div class="login-inner">
+
+      <div class="login-header">
+        <button id="backToRoleBtn" class="login-back">← Back</button>
+        <div class="login-role-badge" id="loginRoleBadge">Passenger</div>
+        <div class="login-title">Welcome back</div>
+        <div class="login-sub">Sign in to your EcoRide account</div>
+      </div>
+
+      <div class="form-group">
+        <label>Phone / Email</label>
+        <input class="form-input" id="loginEmail" placeholder="+63 912 345 6789" type="text">
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input class="form-input" id="loginPassword" placeholder="••••••••" type="password">
+      </div>
+      <div class="forgot"><span>Forgot password?</span></div>
+
+      <button class="login-btn" id="loginBtn">Sign In →</button>
+
+      <div class="login-divider">or</div>
+      <div class="login-register">No account yet? <span id="registerLink">Register here</span></div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+     APP SCREEN
+════════════════════════════════ -->
+  <div class="screen" id="app">
+
+    <!-- Top Nav -->
+    <div class="app-nav">
+      <div class="nav-logo">Eco<em>Ride</em></div>
+      <div class="nav-badge" id="appBadge">Passenger</div>
+      <button class="nav-logout" id="signOutBtn">Sign out</button>
+    </div>
+
+    <!-- ─────────────────────────────
+       PASSENGER VIEW
+  ────────────────────────────── -->
+    <div class="view" id="passengerView">
+      <div class="view-body">
+
+        <!-- Home Tab -->
+        <div class="tab on" id="p-home">
+          <div class="welcome-row">
+            <div class="welcome-avatar">J</div>
+            <div>
+              <div style="font-size:15px;font-weight:800">Hey, Juan! 👋</div>
+              <div style="font-size:13px;color:var(--muted)">Where to in La Terraza?</div>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <div class="map-pin">📍</div>
+            <div class="map-label">📌 La Terraza Subdivision, Imus</div>
+          </div>
+
+          <div class="card">
+            <div class="card-label">Pickup Point</div>
+            <select class="route-select" id="pickupSelect">
+              <option>La Terraza Main Gate</option>
+              <option>Block 1 – Sampaguita St.</option>
+              <option>Block 3 – Rosal St.</option>
+              <option>Block 5 – Ilang-Ilang St.</option>
+              <option>La Terraza Covered Court</option>
+              <option>Phase 2 Entrance</option>
+            </select>
+            <div class="card-label">Drop-off Point</div>
+            <select class="route-select" id="dropoffSelect">
+              <option value="">-- Select destination --</option>
+              <option>La Terraza Main Gate</option>
+              <option>Block 1 – Sampaguita St.</option>
+              <option>Block 3 – Rosal St.</option>
+              <option>Block 5 – Ilang-Ilang St.</option>
+              <option>La Terraza Covered Court</option>
+              <option>Phase 2 Entrance</option>
+              <option>Basketball Court Area</option>
+            </select>
+          </div>
+
+          <div class="card" style="display:flex;align-items:center;gap:14px;padding:14px 16px">
+            <div
+              style="width:46px;height:46px;border-radius:12px;background:var(--green-dim);display:flex;align-items:center;justify-content:center;font-size:24px">
+              ⚡</div>
+            <div>
+              <div style="font-size:14px;font-weight:800">E-Bike Ride</div>
+              <div style="font-size:13px;color:var(--muted);margin-top:2px">Within La Terraza · ₱10–25</div>
+            </div>
+            <div style="margin-left:auto"><span class="badge badge-green">Selected ✓</span></div>
+          </div>
+
+          <button type="button" class="btn-green" id="bookRideBtn">⚡ Book E-Bike Now</button>
+        </div>
+
+        <!-- History Tab -->
+        <div class="tab" id="p-history">
+          <div class="section-title">Ride History</div>
+          <div class="card" id="historyContainer">
+            <!-- History will be loaded here -->
+          </div>
+        </div>
+
+        <!-- Profile Tab -->
+        <div class="tab" id="p-profile">
+          <div class="profile-head">
+            <div class="prof-avatar" id="profAvatar">J</div>
+            <div class="prof-name" id="profName">Juan dela Cruz</div>
+            <div class="prof-sub" id="profSub">📞 +63 912 345 6789</div>
+            <div style="margin-top:10px"><span class="badge badge-green">Verified ✓</span></div>
+          </div>
+          <div class="card">
+            <div class="list-item">
+              <div class="list-item-icon">✏️</div>
+              <div class="list-item-text">Edit Profile</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item">
+              <div class="list-item-icon">🔔</div>
+              <div class="list-item-text">Notifications</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item">
+              <div class="list-item-icon">❓</div>
+              <div class="list-item-text">Help &amp; Support</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item" id="profileSignOut">
+              <div class="list-item-icon">🚪</div>
+              <div class="list-item-text">Sign Out</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="bot-nav">
+        <button class="bnav-item on" id="pn0" data-tab="home"><span class="ni">🏠</span>Home</button>
+        <button class="bnav-item" id="pn1" data-tab="history"><span class="ni">🕐</span>History</button>
+        <button class="bnav-item" id="pn2" data-tab="profile"><span class="ni">👤</span>Profile</button>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────
+       RIDER VIEW - WITH SEPARATE TABS FOR ACCEPT & COMPLETE
+  ────────────────────────────── -->
+    <div class="view" id="riderView">
+      <div class="view-body">
+
+        <!-- TAB 1: ACCEPT RIDES -->
+        <div class="tab on" id="r-accept">
+          <div class="section-title">Available Rides</div>
+          <div id="pendingRidesContainer"></div>
+        </div>
+
+        <!-- TAB 2: ACTIVE RIDE (COMPLETE) -->
+        <div class="tab" id="r-active">
+          <div class="section-title">Your Active Ride</div>
+          <div id="activeRideCard">
+            <div class="card" style="text-align: center; color: #7d8590;">
+              No active ride. Accept a ride first.
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: EARNINGS -->
+        <div class="tab" id="r-earnings">
+          <div class="card">
+            <div class="card-label">This Week</div>
+            <div style="text-align:center;padding:8px 0 4px">
+              <div style="font-family:'Syne',sans-serif;font-size:36px;font-weight:800;color:var(--green)"
+                id="weeklyEarnings">₱0</div>
+              <div style="font-size:13px;color:var(--muted)" id="weeklyTrips">0 trips completed</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-label">Recent Trips</div>
+            <div id="recentTripsContainer"></div>
+          </div>
+        </div>
+
+        <!-- TAB 4: PROFILE -->
+        <div class="tab" id="r-profile">
+          <div class="profile-head">
+            <div class="prof-avatar" id="riderProfAvatar">M</div>
+            <div class="prof-name" id="riderProfName">Mark Santos</div>
+            <div class="prof-sub">📍 La Terraza, Imus</div>
+            <div style="margin-top:10px;display:flex;gap:8px;justify-content:center">
+              <span class="badge badge-green">Verified ✓</span>
+              <span class="badge badge-blue">Top Rider</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="list-item">
+              <div class="list-item-icon">⚡</div>
+              <div class="list-item-text">My E-Bike</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item">
+              <div class="list-item-icon">📄</div>
+              <div class="list-item-text">Documents</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item">
+              <div class="list-item-icon">🏦</div>
+              <div class="list-item-text">GCash Account</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+            <div class="list-item" id="riderProfileSignOut">
+              <div class="list-item-icon">🚪</div>
+              <div class="list-item-text">Sign Out</div>
+              <div class="list-item-arrow">›</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="bot-nav">
+        <button class="bnav-item on" id="rn0" data-tab="accept"><span class="ni">📋</span>Accept</button>
+        <button class="bnav-item" id="rn1" data-tab="active"><span class="ni">🚗</span>Active Ride</button>
+        <button class="bnav-item" id="rn2" data-tab="earnings"><span class="ni">💰</span>Earnings</button>
+        <button class="bnav-item" id="rn3" data-tab="profile"><span class="ni">👤</span>Profile</button>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────
+       ADMIN VIEW
+  ────────────────────────────── -->
+    <div class="view" id="adminView">
+      <div class="view-body">
+
+        <!-- Dashboard Tab -->
+        <div class="tab on" id="a-dash">
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">⚡</div>
+              <div class="stat-val" id="totalRides">0</div>
+              <div class="stat-lbl">Total Rides</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">💵</div>
+              <div class="stat-val" id="totalRevenue">₱0</div>
+              <div class="stat-lbl">Revenue</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">👥</div>
+              <div class="stat-val" id="totalPassengers">0</div>
+              <div class="stat-lbl">Passengers</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🚲</div>
+              <div class="stat-val" id="totalRiders">0</div>
+              <div class="stat-lbl">Active Riders</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
+              <div class="section-title" style="margin-bottom:0">Live Rides</div>
+              <span class="badge badge-green" id="liveRidesBadge">● 0 Active</span>
+            </div>
+            <table class="admin-table" id="liveRidesTable">
+              <tr>
+                <th>Ride ID</th>
+                <th>Pickup</th>
+                <th>Dropoff</th>
+                <th>Fare</th>
+                <th>Status</th>
+              </tr>
+              <tr>
+                <td colspan="5" style="text-align:center;color:var(--muted)">No active rides</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Users Tab -->
+        <div class="tab" id="a-users">
+          <div class="section-title">All Users</div>
+          <div class="card">
+            <table class="admin-table" id="usersTable">
+              <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Status</th>
+              </tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Routes Tab -->
+        <div class="tab" id="a-routes">
+          <div class="section-title">La Terraza Routes</div>
+          <div class="card">
+            <div class="card-label">All Route Stops</div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <div class="route-tag">📍 La Terraza Main Gate <span>Entry/Exit</span></div>
+              <div class="route-tag">📍 Block 1 – Sampaguita St.</div>
+              <div class="route-tag">📍 Block 3 – Rosal St.</div>
+              <div class="route-tag">📍 Block 5 – Ilang-Ilang St.</div>
+              <div class="route-tag">📍 La Terraza Covered Court <span>Center</span></div>
+              <div class="route-tag">📍 Phase 2 Entrance</div>
+              <div class="route-tag">📍 Basketball Court Area</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="bot-nav">
+        <button class="bnav-item on" id="an0" data-tab="dash"><span class="ni">📊</span>Dashboard</button>
+        <button class="bnav-item" id="an1" data-tab="users"><span class="ni">👥</span>Users</button>
+        <button class="bnav-item" id="an2" data-tab="routes"><span class="ni">🗺️</span>Routes</button>
+      </div>
+    </div>
+
+  </div><!-- /app -->
+
+  <script src="api.js"></script>
+</body>
+
+</html>

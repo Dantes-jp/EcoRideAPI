@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "wAgesnieBTM=",
+  "dgSpecHash": "yVlxkG9uKCE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\admin\\Desktop\\EcoRideAPI\\EcoRideAPI.csproj",
+  "projectFilePath": "C:\\Users\\admin\\Desktop\\integ\\EcoRideAPI\\EcoRideAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\admin\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\admin\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",

@@ -2476,11 +2476,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\admin\\Desktop\\EcoRideAPI\\EcoRideAPI.csproj",
+      "projectUniqueName": "C:\\Users\\admin\\Desktop\\integ\\EcoRideAPI\\EcoRideAPI.csproj",
       "projectName": "EcoRideAPI",
-      "projectPath": "C:\\Users\\admin\\Desktop\\EcoRideAPI\\EcoRideAPI.csproj",
+      "projectPath": "C:\\Users\\admin\\Desktop\\integ\\EcoRideAPI\\EcoRideAPI.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\admin\\Desktop\\EcoRideAPI\\obj\\",
+      "outputPath": "C:\\Users\\admin\\Desktop\\integ\\EcoRideAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",

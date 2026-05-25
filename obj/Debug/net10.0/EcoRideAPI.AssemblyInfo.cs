@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcoRideAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfe905e6200531aa3e3d8b1f4e776c672c670ccc")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcoRideAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcoRideAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
